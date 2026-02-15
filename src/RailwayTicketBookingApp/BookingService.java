@@ -39,7 +39,7 @@ public class BookingService extends DBConnection {
         }
         int basePrice = trow.getInt("price");
 
-        // Destination list
+        //to view  Destination list
         System.out.println("\nAvailable Destinations:");
         String adq="SELECT * FROM destination";
         PreparedStatement a_dest_ps =con.prepareStatement(adq);
